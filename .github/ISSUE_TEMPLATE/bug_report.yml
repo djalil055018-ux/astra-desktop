@@ -1,0 +1,36 @@
+name: Ошибка в Astra Desktop
+description: Сообщить о проблеме приложения или оформления Windows
+title: "[Ошибка]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия Astra Desktop
+      placeholder: "0.2.2"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Версия и сборка Windows
+      placeholder: "Windows 11 25H2, 26200.8106"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести
+      description: Какие действия приводят к проблеме?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что произошло и что ожидалось
+    validations:
+      required: true
+  - type: textarea
+    id: displays
+    attributes:
+      label: Экраны и дополнительные модули
+      description: Количество экранов, масштаб, включённые эффекты или модули. Личные файлы и журналы целиком не нужны.

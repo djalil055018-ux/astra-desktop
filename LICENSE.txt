@@ -1,0 +1,34 @@
+ASTRA DESKTOP — FREE BINARY USE
+Copyright (c) 2026 djalil055018-ux. All rights reserved.
+
+Permission is granted, free of charge, to download official, unmodified binary
+releases of Astra Desktop, install them on your computers, and run them for
+personal or business use.
+
+This permission is not an open-source license. No permission is granted to
+modify, sell, redistribute, relicense, or create derivative versions of the
+author's application, except where applicable law permits or the author gives
+separate permission. The application's source code is not published here.
+You may share links to the official repository and release downloads.
+
+The software is provided "AS IS", without warranties of any kind, to the extent
+permitted by applicable law.
+
+Third-party components retain their own licenses and notices. This file does
+not replace or restrict permissions granted by those components' licenses.
+See THIRD-PARTY-NOTICES.md and the licenses directory in the distribution.
+
+РУССКИЙ
+
+Разрешается бесплатно скачивать официальные неизменённые сборки Astra Desktop,
+устанавливать их на свои компьютеры и использовать в личных или рабочих целях.
+Можно свободно делиться ссылками на официальный репозиторий и релизы.
+
+Это не открытая лицензия. Права на изменение, продажу, повторное распространение
+и создание производных версий авторского приложения этим разрешением
+не предоставляются, кроме случаев, предусмотренных законом, или отдельного
+разрешения автора. Исходный код здесь не опубликован.
+
+Программа предоставляется «как есть», без гарантий в пределах, допускаемых
+применимым законодательством. Лицензии сторонних компонентов сохраняют силу;
+эти условия их не ограничивают.

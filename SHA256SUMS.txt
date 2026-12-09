@@ -1,0 +1,2 @@
+8f5816a2fb24ff65e4e61b513ecf3bf700be2d181011cdfb9059c50054383f92  AstraDesktop-win-x64.zip
+de392b7a74e14c56875de26e857aa310fb91a3a1a7a53c57c480b1d8f92f6b3e  AstraDesktop/AstraDesktop.exe

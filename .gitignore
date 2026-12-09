@@ -1,0 +1,13 @@
+# This repository publishes documentation and official binary releases only.
+src/
+dist/
+artifacts/
+package/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.log
+settings.json
+*backup*.json
+.env*
