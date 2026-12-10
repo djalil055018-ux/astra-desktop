@@ -2,18 +2,22 @@
 
 **Живые обои, стеклянные панели и оформление Windows в одном приложении.**
 
-[**Скачать для Windows x64**](https://github.com/djalil055018-ux/astra-desktop/releases/latest/download/AstraDesktop-win-x64.zip) · [Все версии](https://github.com/djalil055018-ux/astra-desktop/releases) · [Сообщить об ошибке](https://github.com/djalil055018-ux/astra-desktop/issues/new/choose)
+[**Скачать Setup.exe для Windows x64**](https://github.com/djalil055018-ux/astra-desktop/releases/latest/download/Setup.exe) · [Переносимая версия ZIP](https://github.com/djalil055018-ux/astra-desktop/releases/latest/download/AstraDesktop-win-x64.zip) · [Все версии](https://github.com/djalil055018-ux/astra-desktop/releases) · [Сообщить об ошибке](https://github.com/djalil055018-ux/astra-desktop/issues/new/choose)
 
 Текущая версия: **0.2.2**. Интерфейс на русском языке. Установка и использование бесплатны.
 
 ## Установка
 
-1. Скачайте **AstraDesktop-win-x64.zip** из [последнего релиза](https://github.com/djalil055018-ux/astra-desktop/releases/latest).
-2. Полностью распакуйте архив в постоянную папку, например `Документы\AstraDesktop`.
-3. Запустите `AstraDesktop.exe`. Отдельная установка .NET не нужна.
+1. Скачайте **Setup.exe** из [последнего релиза](https://github.com/djalil055018-ux/astra-desktop/releases/latest).
+2. Запустите установщик, примите условия и выберите папку и ярлыки. Распаковывать архив не нужно.
+3. Запустите **Astra Desktop** из меню «Пуск». Отдельная установка .NET не нужна.
 4. В разделе **«Живые обои»** выберите сцену и нажмите **«Установить обои»**. Для своего видео используйте **«Добавить файл»**.
 
-Это переносимая версия. Архивы **Source code**, которые GitHub добавляет автоматически, содержат документы страницы проекта. Приложение находится в **AstraDesktop-win-x64.zip**.
+Установщик работает для текущего пользователя без запроса администратора; стандартная папка — `%LOCALAPPDATA%\Programs\AstraDesktop`. Перед обновлением завершите Astra через значок в трее → **«Выход»**. Установщик не завершает работающую программу принудительно.
+
+Альтернатива без установки: скачайте **AstraDesktop-win-x64.zip**, полностью распакуйте его в постоянную папку и запустите `AstraDesktop.exe`. Архивы **Source code**, которые GitHub добавляет автоматически, содержат документы страницы проекта, а не приложение.
+
+Удаление: **Параметры Windows → Приложения → Установленные приложения → Astra Desktop → Удалить**. Библиотека обоев, настройки и резервные копии сохраняются. Чтобы вернуть обычное оформление, сначала используйте **«Восстановление»** в Astra и удалите дополнительные модули из приложения: удаление основного приложения не удаляет их автоматически.
 
 При первом запуске обои и оформление Windows автоматически не меняются. Закрытие окна оставляет Astra в трее; полный выход доступен через меню значка Astra. Живые обои работают, пока приложение запущено.
 
@@ -38,13 +42,13 @@
 - Для видео нужны медиакомпоненты и кодеки Windows. Рекомендуется MP4/H.264.
 - Для первоначальной установки дополнительных модулей требуется интернет. Windows может запросить права администратора.
 
-Среда выполнения .NET включена в архив. Основное приложение работает без прав администратора. Несколько мониторов и смешанный DPI пока не проверены.
+Среда выполнения .NET включена в установщик и архив. Основное приложение работает без прав администратора. Несколько мониторов и смешанный DPI пока не проверены.
 
 ## Дополнительные эффекты
 
 Обои работают без дополнительных модулей. Для стекла папок используется [ExplorerBlurMica](https://github.com/Maplespe/ExplorerBlurMica) 2.1.0; для дока — отдельный переносимый [Windhawk](https://github.com/ramensoftware/windhawk) 2.0 beta 1 и [Mac Island & Dock](https://windhawk.net/mods/mac-island-dock) 3.4.1. Нижнее стекло использует [Windows 11 Taskbar Styler](https://windhawk.net/mods/windows-11-taskbar-styler) 1.11.2.
 
-Компоненты загружаются из официальных источников по нажатию соответствующих кнопок. Они не включены в архив Astra. Подробности и авторы — в [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Компоненты загружаются из официальных источников по нажатию соответствующих кнопок. Они не включены в установщик и архив Astra. Подробности и авторы — в [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 В некоторых сборках Windows доступно скругление штатной панели вместо полного стиля внешнего дока: размер значков и отступ задаёт Windows, а скругление и стекло доступны в Astra. Этот режим требует запущенной Astra. Совместимость дополнительных эффектов может зависеть от обновлений Windows.
 
@@ -70,4 +74,4 @@
 
 ---
 
-**English:** Astra Desktop is a free-to-use Windows personalization app with live wallpapers, Explorer glass, a rounded dock, independent panel transparency, icons and cursors. Download **AstraDesktop-win-x64.zip** from [Releases](https://github.com/djalil055018-ux/astra-desktop/releases/latest), extract it and run `AstraDesktop.exe`. The UI is in Russian. The .NET runtime is included. This is a binary-distribution repository; the application is not open source. See [LICENSE.txt](LICENSE.txt) and [third-party notices](THIRD-PARTY-NOTICES.md).
+**English:** Astra Desktop is a free-to-use Windows personalization app with live wallpapers, Explorer glass, a rounded dock, independent panel transparency, icons and cursors. Download **Setup.exe** from [Releases](https://github.com/djalil055018-ux/astra-desktop/releases/latest) and follow the installer. A portable ZIP is also available. The UI and installer are in Russian. The .NET runtime is included. Uninstall through Windows Settings; user data and optional modules are kept. Restore appearance and remove optional modules in Astra before uninstalling if needed. This is a binary-distribution repository; the application is not open source. See [LICENSE.txt](LICENSE.txt) and [third-party notices](THIRD-PARTY-NOTICES.md).

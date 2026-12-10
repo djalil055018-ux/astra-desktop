@@ -34,3 +34,7 @@ Windows 11 Taskbar Styler 1.11.2 is by **m417z / Michael Maltsev**, GPL-3.0. It 
 - Styling API and built-in WindhawkBlur material: https://github.com/ramensoftware/windows-11-taskbar-styling-guide
 
 Astra supplies its own narrow style configuration for the taskbar background fill and stroke. It does not apply the mod's bundled themes or lower the opacity of taskbar text, icons, folder windows or other applications. Disabling the mod restores its original XAML properties.
+
+## Windows installer
+
+Setup.exe is built with [NSIS 3.12](https://nsis.sourceforge.io/) by the NSIS contributors, using its zlib compression module. The installer engine, Modern UI, bundled plug-ins and zlib module are used under the zlib/libpng license. The NSIS license notices are included in `licenses/NSIS-LICENSE.txt` in the installed application. The optional portable Astra ZIP does not contain the NSIS installer engine.
